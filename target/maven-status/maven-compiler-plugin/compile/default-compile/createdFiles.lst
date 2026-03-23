@@ -1,0 +1,7 @@
+organizer\RandomSorter.class
+organizer\RecentMistakesFirstSorter.class
+util\FileLoader.class
+app\Main.class
+model\FlashCard.class
+organizer\CardOrganizer.class
+service\FlashCardService.class
